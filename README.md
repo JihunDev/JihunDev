@@ -31,7 +31,7 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=c,cpp,rust,py" height="44" alt="C, C++, Rust, Python" /><br /><sub>C · C++ · Rust · Python</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=linux" height="44" alt="Embedded Linux" /><br /><sub>Embedded C · Embedded Linux</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=ros" height="44" alt="ROS, ROS 2" /><br /><sub>ROS · ROS 2</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=ros,octave" height="44" alt="ROS, ROS 2, Octave" /><br /><sub>ROS · ROS 2 · Octave</sub></td>
   </tr>
   <tr>
     <th>🧩 Web Backend</th>
@@ -39,15 +39,15 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
     <th>🔧 DevOps</th>
   </tr>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=django,flask" height="44" alt="Django, Flask" /><br /><sub>Django · Flask</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=django,flask,postgres" height="44" alt="Django, Flask, PostgreSQL" /><br /><sub>Django · Flask · PostgreSQL</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=vim,neovim,vscode" height="44" alt="Vim, Neovim, VS Code" /><br /><sub>Vim · Neovim · VS Code</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=git,github,githubactions,docker" height="44" alt="Git, GitHub, GitHub Actions, Docker" /><br /><sub>Git · GitHub · GitHub Actions · Docker</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=git,github,githubactions,jenkins,docker" height="44" alt="Git, GitHub, GitHub Actions, Jenkins, Docker" /><br /><sub>Git · GitHub · GitHub Actions · Jenkins · Docker</sub></td>
   </tr>
   <tr>
     <th colspan="3">🤝 Collaboration</th>
   </tr>
   <tr>
-    <td colspan="3" align="center"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" /><br /><sub>Slack · Jira · Confluence · Linear · Notion</sub></td>
+    <td colspan="3" align="center"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/figma.svg?height=40" height="40" alt="Figma" /><br /><sub>Slack · Jira · Confluence · Linear · Notion · Figma</sub></td>
   </tr>
 </table>
 </div>
