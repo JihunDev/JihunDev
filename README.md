@@ -7,14 +7,6 @@
   <img src="assets/banner.svg" width="100%" alt="Jihun Kim — Senior R&amp;D Engineer · Team Lead @ SkyAutoNet · Embedded Systems · Autonomous Driving · Seoul, Korea" />
 </p>
 
-<p align="center">
-  <a href="mailto:Jihun.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=70a5fd" alt="Email" /></a>
-  <a href="https://linkedin.com/in/jihun-kim"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzcwYTVmZCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-  <a href="https://jihundev.github.io"><img src="https://img.shields.io/badge/Tech_Blog-1a1b27?style=for-the-badge&logo=rss&logoColor=70a5fd" alt="Tech Blog" /></a>
-  <a href="https://stackoverflow.com/users/5311181"><img src="https://img.shields.io/badge/Stack_Overflow-1a1b27?style=for-the-badge&logo=stackoverflow&logoColor=70a5fd" alt="Stack Overflow" /></a>
-  <a href="https://calendly.com/jihun-dev/30min"><img src="https://img.shields.io/badge/Coffee_Chat-1a1b27?style=for-the-badge&logo=calendly&logoColor=70a5fd" alt="Coffee Chat" /></a>
-</p>
-
 <img src="assets/Night_Coding.gif" align="right" width="34%" alt="Night coding" />
 
 ### <img src="assets/Hand_Wave.gif" width="26" alt="wave" /> About Me
@@ -24,6 +16,8 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
 - 🌱 Currently learning **Advanced Rust** and **Software Engineering Practices**
 - 🔬 Interested in **Sensor Fusion** and **MPC Control**
 - ✍️ Writing book reviews & dev notes on my [Tech Blog](https://jihundev.github.io)
+- 💬 Sharing answers on [Stack Overflow](https://stackoverflow.com/users/5311181)
+- ☕ Open to a [30-min coffee chat](https://calendly.com/jihun-dev/30min)
 
 ### 🛠️ Tech Stack
 
