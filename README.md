@@ -30,7 +30,7 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=c,cpp,rust,py" height="44" alt="C, C++, Rust, Python" /><br /><sub>C · C++ · Rust · Python</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=linux" height="44" alt="Embedded Linux" /><br /><sub>Embedded C · Embedded Linux</sub></td>
+    <td align="center"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=44" height="44" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="44" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=44" height="44" alt="STM32" /><br /><sub>Embedded C · Embedded Linux · STM32</sub></td>
     <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=ros,octave" height="44" alt="ROS, ROS 2, Octave" /><br /><sub>ROS · ROS 2 · Octave</sub></td>
   </tr>
   <tr>
