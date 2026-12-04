@@ -24,36 +24,36 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
 <div align="center">
 <table>
   <tr>
-    <th width="240">🔤 Languages</th>
-    <th width="240">🔌 Embedded</th>
-    <th width="240">🤖 Robotics</th>
+    <th align="left" width="180">🔤 Languages</th>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=c,cpp,rust,py" height="40" alt="C, C++, Rust, Python" /><br /><sub>C · C++ · Rust · Python</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=c,cpp,rust,py" height="44" alt="C, C++, Rust, Python" /><br /><sub>C · C++ · Rust · Python</sub></td>
-    <td align="center"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=44" height="44" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="44" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=44" height="44" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=44" height="44" alt="ESP32" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=ros,octave" height="44" alt="ROS, ROS 2, Octave" /><br /><sub>ROS · ROS 2 · Octave</sub></td>
+    <th align="left" width="180">🔌 Embedded</th>
+    <td width="540"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=40" height="40" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="40" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=40" height="40" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=40" height="40" alt="ESP32" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32</sub></td>
   </tr>
   <tr>
-    <th>🧩 Web Backend</th>
-    <th>💻 Editors</th>
-    <th>🔧 DevOps</th>
+    <th align="left" width="180">🤖 Robotics</th>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=ros,octave" height="40" alt="ROS, ROS 2, Octave" /><br /><sub>ROS · ROS 2 · Octave</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=django,flask,postgres" height="44" alt="Django, Flask, PostgreSQL" /><br /><sub>Django · Flask · PostgreSQL</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=vim,neovim,vscode" height="44" alt="Vim, Neovim, VS Code" /><br /><sub>Vim · Neovim · VS Code</sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?theme=dark&i=git,github,githubactions,jenkins,docker" height="44" alt="Git, GitHub, GitHub Actions, Jenkins, Docker" /><br /><sub>Git · GitHub · GitHub Actions · Jenkins · Docker</sub></td>
+    <th align="left" width="180">🧩 Web Backend</th>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=django,flask,postgres" height="40" alt="Django, Flask, PostgreSQL" /><br /><sub>Django · Flask · PostgreSQL</sub></td>
   </tr>
   <tr>
-    <th colspan="3">🧠 AI Tools</th>
+    <th align="left" width="180">💻 Editors</th>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=vim,neovim,vscode" height="40" alt="Vim, Neovim, VS Code" /><br /><sub>Vim · Neovim · VS Code</sub></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757&amp;height=40" height="40" alt="Claude Code" />&nbsp;&nbsp;<img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F&amp;height=40" height="40" alt="Codex" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/favicon.svg" height="40" alt="Hermes Agent" />&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png" height="40" alt="Orca" />&nbsp;&nbsp;<img src="https://api.iconify.design/simple-icons/warp.svg?color=%2301A4FF&amp;height=40" height="40" alt="Warp" /><br /><sub>Claude Code · Codex · Hermes Agent · Orca · Warp</sub></td>
+    <th align="left" width="180">🔧 DevOps</th>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=git,github,githubactions,jenkins,docker" height="40" alt="Git, GitHub, GitHub Actions, Jenkins, Docker" /><br /><sub>Git · GitHub · GitHub Actions · Jenkins · Docker</sub></td>
   </tr>
   <tr>
-    <th colspan="3">🤝 Collaboration</th>
+    <th align="left" width="180">🧠 AI Tools</th>
+    <td width="540"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757&amp;height=40" height="40" alt="Claude Code" />&nbsp;<img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F&amp;height=40" height="40" alt="Codex" />&nbsp;<img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/favicon.svg" height="40" alt="Hermes Agent" />&nbsp;<img src="https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png" height="40" alt="Orca" />&nbsp;<img src="https://api.iconify.design/simple-icons/warp.svg?color=%2301A4FF&amp;height=40" height="40" alt="Warp" /><br /><sub>Claude Code · Codex · Hermes Agent · Orca · Warp</sub></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" />&nbsp;&nbsp;<img src="https://api.iconify.design/logos/figma.svg?height=40" height="40" alt="Figma" /><br /><sub>Slack · Jira · Confluence · Linear · Notion · Figma</sub></td>
+    <th align="left" width="180">🤝 Collaboration</th>
+    <td width="540"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" />&nbsp;<img src="https://api.iconify.design/logos/figma.svg?height=40" height="40" alt="Figma" /><br /><sub>Slack · Jira · Confluence · Linear · Notion · Figma</sub></td>
   </tr>
 </table>
 </div>
