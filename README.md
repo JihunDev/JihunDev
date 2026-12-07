@@ -29,11 +29,15 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <th align="left" width="180">🔌 Embedded</th>
-    <td width="540"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=40" height="40" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="40" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=40" height="40" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=40" height="40" alt="ESP32" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32</sub></td>
+    <td width="540"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=40" height="40" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="40" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=40" height="40" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=40" height="40" alt="ESP32" />&nbsp;<img src="https://api.iconify.design/simple-icons/wireshark.svg?color=%231679A7&amp;height=40" height="40" alt="Wireshark" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32 · Wireshark</sub></td>
   </tr>
   <tr>
     <th align="left" width="180">🤖 Robotics</th>
     <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=ros,octave" height="40" alt="ROS, ROS 2, Octave" /><br /><sub>ROS · ROS 2 · Octave</sub></td>
+  </tr>
+  <tr>
+    <th align="left" width="180">📐 Design</th>
+    <td width="540"><img src="https://api.iconify.design/simple-icons/kicad.svg?color=%234A6CD4&amp;height=40" height="40" alt="KiCad" />&nbsp;<img src="https://api.iconify.design/logos/blender.svg?height=40" height="40" alt="Blender" />&nbsp;<img src="https://api.iconify.design/logos/figma.svg?height=40" height="40" alt="Figma" />&nbsp;<img src="https://api.iconify.design/simple-icons/diagramsdotnet.svg?color=%23F08705&amp;height=40" height="40" alt="draw.io" /><br /><sub>KiCad · Blender · Figma · draw.io</sub></td>
   </tr>
   <tr>
     <th align="left" width="180">🧩 Web Backend</th>
@@ -41,7 +45,7 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <th align="left" width="180">💻 Editors</th>
-    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=vim,neovim,vscode" height="40" alt="Vim, Neovim, VS Code" /><br /><sub>Vim · Neovim · VS Code</sub></td>
+    <td width="540"><img src="https://skillicons.dev/icons?theme=dark&i=vim,neovim,vscode" height="40" alt="Vim, Neovim, VS Code" />&nbsp;<img src="https://api.iconify.design/simple-icons/obsidian.svg?color=%237C3AED&amp;height=40" height="40" alt="Obsidian" /><br /><sub>Vim · Neovim · VS Code · Obsidian</sub></td>
   </tr>
   <tr>
     <th align="left" width="180">🔧 DevOps</th>
@@ -53,7 +57,7 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <th align="left" width="180">🤝 Collaboration</th>
-    <td width="540"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" />&nbsp;<img src="https://api.iconify.design/logos/figma.svg?height=40" height="40" alt="Figma" /><br /><sub>Slack · Jira · Confluence · Linear · Notion · Figma</sub></td>
+    <td width="540"><img src="https://api.iconify.design/logos/slack-icon.svg?height=40" height="40" alt="Slack" />&nbsp;<img src="https://api.iconify.design/logos/jira.svg?height=40" height="40" alt="Jira" />&nbsp;<img src="https://api.iconify.design/logos/confluence.svg?height=40" height="40" alt="Confluence" />&nbsp;<img src="https://api.iconify.design/simple-icons/linear.svg?color=%235E6AD2&amp;height=40" height="40" alt="Linear" />&nbsp;<img src="https://api.iconify.design/logos/notion-icon.svg?height=40" height="40" alt="Notion" /><br /><sub>Slack · Jira · Confluence · Linear · Notion</sub></td>
   </tr>
 </table>
 </div>
