@@ -29,7 +29,11 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <th align="left" width="180">🔌 Embedded</th>
-    <td width="540"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=40" height="40" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="40" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=40" height="40" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=40" height="40" alt="ESP32" />&nbsp;<img src="https://api.iconify.design/simple-icons/wireshark.svg?color=%231679A7&amp;height=40" height="40" alt="Wireshark" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32 · Wireshark</sub></td>
+    <td width="540"><img src="https://api.iconify.design/devicon/embeddedc.svg?height=40" height="40" alt="Embedded C" />&nbsp;<img src="https://skillicons.dev/icons?theme=dark&i=linux" height="40" alt="Embedded Linux" />&nbsp;<img src="https://api.iconify.design/simple-icons/stmicroelectronics.svg?color=%233CB4E6&amp;height=40" height="40" alt="STM32" />&nbsp;<img src="https://api.iconify.design/simple-icons/espressif.svg?color=%23E7352C&amp;height=40" height="40" alt="ESP32" /><br /><sub>Embedded C · Embedded Linux · STM32 · ESP32</sub></td>
+  </tr>
+  <tr>
+    <th align="left" width="180">🔍 Debugging</th>
+    <td width="540"><img src="https://api.iconify.design/simple-icons/gnu.svg?color=%23A42E2B&amp;height=40" height="40" alt="GDB" />&nbsp;<img src="https://api.iconify.design/simple-icons/wireshark.svg?color=%231679A7&amp;height=40" height="40" alt="Wireshark" /><br /><sub>GDB · Wireshark</sub></td>
   </tr>
   <tr>
     <th align="left" width="180">🤖 Robotics</th>
