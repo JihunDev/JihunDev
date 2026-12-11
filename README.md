@@ -57,7 +57,7 @@ I'm **Jihun**, a passionate embedded developer from Korea — currently a Senior
   </tr>
   <tr>
     <th align="left" width="180">🧠 AI Tools</th>
-    <td width="540"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757&amp;height=40" height="40" alt="Claude Code" />&nbsp;<img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F&amp;height=40" height="40" alt="Codex" />&nbsp;<img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/website/static/img/favicon.svg" height="40" alt="Hermes Agent" />&nbsp;<img src="https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png" height="40" alt="Orca" />&nbsp;<img src="https://api.iconify.design/simple-icons/warp.svg?color=%2301A4FF&amp;height=40" height="40" alt="Warp" /><br /><sub>Claude Code · Codex · Hermes Agent · Orca · Warp</sub></td>
+    <td width="540"><img src="https://api.iconify.design/simple-icons/claude.svg?color=%23D97757&amp;height=40" height="40" alt="Claude Code" />&nbsp;<img src="https://api.iconify.design/simple-icons/openai.svg?color=%2310A37F&amp;height=40" height="40" alt="Codex" />&nbsp;<img src="assets/hermes-agent.svg" height="40" alt="Hermes Agent" />&nbsp;<img src="https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png" height="40" alt="Orca" />&nbsp;<img src="https://api.iconify.design/simple-icons/warp.svg?color=%2301A4FF&amp;height=40" height="40" alt="Warp" /><br /><sub>Claude Code · Codex · Hermes Agent · Orca · Warp</sub></td>
   </tr>
   <tr>
     <th align="left" width="180">🤝 Collaboration</th>
